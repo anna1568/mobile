@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Основной контент со скроллом -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:layout_marginBottom="56dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Родитель (BIN) -->
+            <TextView
+                android:text="Данные родителя (бинарный файл BIN)"
+                android:textSize="18sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnSaveParentBin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сохранить родителя (BIN)" />
+
+            <Button
+                android:id="@+id/btnLoadParentBin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Загрузить родителя (BIN)" />
+
+            <Button
+                android:id="@+id/btnDeleteParentBin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Удалить BIN файл" />
+
+            <TextView
+                android:id="@+id/tvParentBinInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="8dp"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Родитель (CSV) -->
+            <TextView
+                android:text="Данные родителя (CSV файл)"
+                android:textSize="18sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnSaveChildrenCsv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сохранить родителя (CSV)" />
+
+            <Button
+                android:id="@+id/btnLoadChildrenCsv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Загрузить родителя (CSV)" />
+
+            <Button
+                android:id="@+id/btnDeleteChildrenCsv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Удалить CSV файл" />
+
+            <TextView
+                android:id="@+id/tvChildrenCsvInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="8dp"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Ребёнок (XLS) -->
+            <TextView
+                android:text="Данные ребёнка (XLS файл)"
+                android:textSize="18sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnSavePhoneXls"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сохранить ребёнка (XLS)" />
+
+            <Button
+                android:id="@+id/btnLoadPhoneXls"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Загрузить ребёнка (XLS)" />
+
+            <Button
+                android:id="@+id/btnDeletePhoneXls"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Удалить XLS файл" />
+
+            <TextView
+                android:id="@+id/tvPhoneXlsInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="8dp"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Нижнее меню -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:menu="@menu/bottom_nav_menu" />
+
+</FrameLayout>

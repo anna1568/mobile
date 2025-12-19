@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Тема приложения -->
+    <style name="Theme.ParentsApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Можно ничего не задавать. Цвета/шрифты добавишь позже при необходимости -->
+    </style>
+</resources>
